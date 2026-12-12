@@ -1,0 +1,17 @@
+tenure_months,monthly_spend,support_tickets,churn
+2,92,5,yes
+5,85,4,yes
+7,79,3,yes
+9,74,4,yes
+12,68,3,yes
+15,61,2,no
+18,58,2,no
+22,54,1,no
+26,49,1,no
+30,45,0,no
+4,88,6,yes
+8,76,5,yes
+13,65,3,no
+17,59,2,no
+24,51,1,no
+28,47,1,no
